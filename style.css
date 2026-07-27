@@ -1,0 +1,216 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:#fff;
+}
+
+header{
+min-height:100vh;
+background:linear-gradient(135deg,#0f172a,#2563eb);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+}
+
+.logo{
+font-size:32px;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#fff;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#38bdf8;
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:60px 8%;
+min-height:85vh;
+gap:50px;
+}
+
+.left{
+flex:1;
+}
+
+.left h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.left p{
+font-size:18px;
+line-height:30px;
+margin-bottom:30px;
+color:#d1d5db;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#38bdf8;
+color:white;
+text-decoration:none;
+border-radius:50px;
+transition:.3s;
+}
+
+.btn:hover{
+background:white;
+color:#2563eb;
+transform:translateY(-5px);
+}
+
+.right{
+flex:1;
+text-align:center;
+}
+
+.right img{
+width:100%;
+max-width:500px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+section{
+padding:80px 8%;
+}
+
+section h2{
+text-align:center;
+font-size:40px;
+margin-bottom:25px;
+}
+
+section p{
+text-align:center;
+max-width:700px;
+margin:auto;
+line-height:28px;
+color:#d1d5db;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:50px;
+}
+
+.card{
+width:300px;
+background:#1e293b;
+padding:30px;
+border-radius:15px;
+text-align:center;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px rgba(56,189,248,.5);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#38bdf8;
+}
+
+#contact{
+background:#111827;
+}
+
+form{
+max-width:600px;
+margin:auto;
+}
+
+form input,
+form textarea{
+width:100%;
+padding:15px;
+margin:15px 0;
+border:none;
+outline:none;
+border-radius:10px;
+}
+
+form textarea{
+height:150px;
+resize:none;
+}
+
+form button{
+padding:15px 35px;
+background:#38bdf8;
+color:#fff;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+form button:hover{
+background:white;
+color:#2563eb;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.left h1{
+font-size:40px;
+}
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:15px;
+}
+
+}
